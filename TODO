@@ -1,0 +1,6 @@
+
+JUL 31, 2020:
+-------------
+
+Support for NUL in stringos?..
+So add stringo->data_size, rework all algorithms to use that...

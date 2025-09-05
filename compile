@@ -1,2 +1,4 @@
+MAIN="${1:-thingo}"
+echo "Compiling: $MAIN" >&2
 CFLAGS="-std=c99 -Wall -Werror"
-gcc $CFLAGS -o thingo src/main/thingo.c src/*.c
+gcc $CFLAGS -o "$MAIN" src/main/"$MAIN".c src/*.c
